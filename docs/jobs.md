@@ -7,9 +7,9 @@
 | CIF | 22245958 |
 | Brand | Aqua Flow Construct |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-11-28 |
+| LastScraped | 2026-12-07 |
 
-## Jobs (7)
+## Jobs (8)
 
 ### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
 
@@ -43,6 +43,12 @@
 - **Location**: Tiha Bargaului
 - **Status**: scraped
 
+### Muncitor Necalificat LA Demolarea Cladirilor, Captuseli Zidarie, Placi Mozaic, Faianta, Gresie, Parchet
+
+- **URL**: [https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812#apply](https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812#apply)
+- **Location**: Tiha Bargaului
+- **Status**: scraped
+
 ### Muncitor necalificat la demolarea clădirilor, căptușeli zidărie, plăci mozaic, faianță, gresie, parchet
 
 - **URL**: [https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486](https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486)
@@ -58,4 +64,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-11-28T15:21:59Z_
+_Generated at 2026-12-07T19:00:26Z_
