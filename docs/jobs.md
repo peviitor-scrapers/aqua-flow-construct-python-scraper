@@ -7,7 +7,7 @@
 | CIF | 22245958 |
 | Brand | Aqua Flow Construct |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-12 |
+| LastScraped | 2026-12-13 |
 
 ## Jobs (8)
 
@@ -64,4 +64,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-12T21:56:00Z_
+_Generated at 2026-12-13T21:14:26Z_
