@@ -9,7 +9,7 @@
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
 | LastScraped | 2026-12-16 |
 
-## Jobs (7)
+## Jobs (5)
 
 ### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
 
@@ -31,18 +31,6 @@
 - **Location**: Tiha Bargaului
 - **Status**: scraped
 
-### Muncitor Necalificat LA Demolarea Cladirilor, Captuseli Zidarie, Placi Mozaic, Faianta, Gresie, Parchet
-
-- **URL**: [https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812](https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812)
-- **Location**: Tiha Bargaului
-- **Status**: scraped
-
-### Muncitor Necalificat LA Demolarea Cladirilor, Captuseli Zidarie, Placi Mozaic, Faianta, Gresie, Parchet
-
-- **URL**: [https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812#apply](https://emprego.com/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-b039a0b0-1a2e-4912-85eb-7335fbc52812#apply)
-- **Location**: Tiha Bargaului
-- **Status**: scraped
-
 ### Muncitor necalificat la demolarea clădirilor, căptușeli zidărie, plăci mozaic, faianță, gresie, parchet
 
 - **URL**: [https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486](https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486)
@@ -58,4 +46,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T02:09:38Z_
+_Generated at 2026-12-16T16:59:10Z_
