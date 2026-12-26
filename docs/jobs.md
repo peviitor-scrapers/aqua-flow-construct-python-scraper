@@ -7,9 +7,9 @@
 | CIF | 22245958 |
 | Brand | Aqua Flow Construct |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-25 |
+| LastScraped | 2026-12-26 |
 
-## Jobs (5)
+## Jobs (4)
 
 ### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
 
@@ -23,12 +23,6 @@
 
 - **URL**: [https://bebee.com/ro/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-a--techmap_ro_3448486](https://bebee.com/ro/jobs/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-a--techmap_ro_3448486)
 - **Location**: TIHA BARGAULUI
-- **Status**: scraped
-
-### Muncitor necalificat la demolarea cladirilor, captuseli zidarie, placi mozaic, faianta, gresie, parchet
-
-- **URL**: [https://jobica.ro/job/muncitor-necalificat-tiha-bargaului-anofm-3448486](https://jobica.ro/job/muncitor-necalificat-tiha-bargaului-anofm-3448486)
-- **Location**: Tiha Bargaului
 - **Status**: scraped
 
 ### Muncitor necalificat la demolarea clădirilor, căptușeli zidărie, plăci mozaic, faianță, gresie, parchet
@@ -46,4 +40,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-25T13:28:27Z_
+_Generated at 2026-12-26T12:47:56Z_
