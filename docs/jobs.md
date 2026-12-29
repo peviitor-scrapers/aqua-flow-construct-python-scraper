@@ -7,9 +7,9 @@
 | CIF | 22245958 |
 | Brand | Aqua Flow Construct |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-28 |
+| LastScraped | 2026-12-29 |
 
-## Jobs (5)
+## Jobs (4)
 
 ### MUNCITOR NECALIFICAT LA DEMOLAREA CLADIRILOR, CAPTUSELI ZIDARIE, PLACI MOZAIC, FAIANTA, GRESIE, PARCHET
 
@@ -31,14 +31,6 @@
 - **Location**: Tiha Bargaului
 - **Status**: scraped
 
-### Muncitor necalificat la demolarea clădirilor, căptușeli zidărie, plăci mozaic, faianță, gresie, parchet
-
-- **URL**: [https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486](https://cauta.ro/locuri-de-munca/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-tiha-bargaului-bistrita-nasaud-3448486)
-- **Location**: TIHA BARGAULUI
-- **Work Mode**: on-site
-- **Tags**: constructii-instalatii, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, gimnazial-scoala-generala, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
 ### Muncitor Necalificat La Demolarea Cladirilor, Captuseli Zidarie, Placi Mozaic, Faianta, Gresie, Parchet
 
 - **URL**: [https://www.jobradar24.ro/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-er89qk](https://www.jobradar24.ro/anunt/muncitor-necalificat-la-demolarea-cladirilor-captuseli-zidarie-placi-mozaic-faianta-gresie-parchet-er89qk)
@@ -46,4 +38,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-28T16:06:50Z_
+_Generated at 2026-12-29T14:50:39Z_
